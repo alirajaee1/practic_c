@@ -5,3 +5,4 @@ def fact(n):
 print(fact(5))
 def a(k ,z):
     return k*z
+    print("ali rajaee")
